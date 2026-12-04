@@ -2,7 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="page_background">#FAFAFA</color>
+    <color name="page_background">#FFFFFF</color>
     <color name="panel_background">#FFFFFF</color>
     <color name="dialog_background">#FFFFFF</color>
     <color name="popup_background">#FFFFFF</color>
@@ -12,11 +12,8 @@
     <color name="text_disabled">#9C9B9F</color>
     <color name="color_primary">@color/material_indigo_500</color>
     <color name="color_primary_dark">@color/material_indigo_500</color>
-    <color name="color_accent">@color/material_indigo_500</color>
-    <color name="color_action">@color/material_indigo_500</color>
-    <color name="on_accent">@android:color/white</color>
+    <color name="color_accent">@color/action_indigo_500</color>
     <color name="ripple">#18000000</color>
-    <color name="ripple_on_accent">#30FFFFFF</color>
     <color name="danger">#BA1A1A</color>
     <color name="launcher_background">#1C1B1F</color>
 </resources>

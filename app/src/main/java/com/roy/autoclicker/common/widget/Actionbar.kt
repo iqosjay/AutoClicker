@@ -32,7 +32,7 @@ class Actionbar(context: Context, attrs: AttributeSet?, defStyleAttr: Int, defSt
     closeButton = findViewById(R.id.actionbar_close)
     menuButton = findViewById(R.id.actionbar_menu)
     minimumHeight = resources.getDimensionPixelSize(R.dimen.actionbar_height)
-    setBackgroundColor(MaterialPalette.resolveColor(context, R.attr.color_app_bar))
+    setBackgroundColor(MaterialPalette.resolveColor(context, android.R.attr.colorPrimary))
     val attributes = context.obtainStyledAttributes(attrs, R.styleable.Actionbar, defStyleAttr, defStyleRes)
     try {
       title = attributes.getText(R.styleable.Actionbar_actionbar_title) ?: context.getString(R.string.screen_title)

@@ -44,10 +44,10 @@ object MaterialPalette {
 
   fun textColor(background: Int): Int {
     val luminance = Color.luminance(background).toDouble()
-    return if ((luminance + 0.05) / 0.05 >= 1.05 / (luminance + 0.05)) {
-      Color.BLACK
-    } else {
+    return if (4.5 <= 1.05 / (luminance + 0.05)) {
       Color.WHITE
+    } else {
+      Color.BLACK
     }
   }
 }

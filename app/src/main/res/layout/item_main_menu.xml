@@ -10,6 +10,6 @@
     android:gravity="center_vertical"
     android:includeFontPadding="false"
     android:drawablePadding="@dimen/space_medium"
-    android:drawableTint="@color/text_secondary"
+    android:drawableTint="?attr/color_action"
     android:textColor="@color/text_primary"
     android:textSize="@dimen/text_button" />

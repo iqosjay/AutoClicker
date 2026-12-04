@@ -62,8 +62,8 @@
         <item name="android:minHeight">@dimen/button_height</item>
         <item name="android:layout_marginTop">0dp</item>
         <item name="android:background">@drawable/background_button_primary</item>
-        <item name="android:textColor">?attr/color_on_button</item>
-        <item name="android:drawableTint">?attr/color_on_button</item>
+        <item name="android:textColor">?attr/color_on_primary</item>
+        <item name="android:drawableTint">?attr/color_on_primary</item>
         <item name="android:stateListAnimator">@animator/button_elevation</item>
     </style>
     <style name="NumberInput">

@@ -2,7 +2,7 @@
 
 一个使用 Kotlin 与 Android 原生 SDK 实现的离线连点工具。通过可拖动的悬浮圆点定位，轻点开始，再按圆点停止。
 
-**[点击下载 app_1.0.apk](./app_1.0.apk?raw=true)**
+**[点击下载 apk_1.1.apk](./apk_1.1.apk?raw=true)**
 
 适用于 Android 7.0（API 24）及以上版本。无需注册、登录或联网。
 
@@ -14,7 +14,7 @@
 - 自动停止时限为 1–3600 秒，默认 60 秒，每次启动重新计时。
 - 支持原位按钮、音量键、锁屏及限时停止。横竖屏切换会停止连点并保留悬浮按钮，需手动重新开始。
 - 独立主题页面，支持跟随系统、亮色、暗色，以及 256 个经典 Material 颜色，初始配色为靛蓝 500。
-- Actionbar 使用所选色块的原色，文字、图标和状态栏自动适配黑白前景。
+- 亮色和暗色模式下，顶栏、状态栏和首页主按钮都直接使用所选原色。文字和图标自动切换黑白，文字按钮和链接使用适合当前背景的强调色。
 - 首次启动展示不可取消的隐私政策弹窗，仅提供「退出」和「我同意」，同意后进入应用。
 - 菜单按「设置、主题、帮助、关于、隐私政策」排列，配有 Material Design 图标。
 
@@ -73,17 +73,17 @@ Windows PowerShell：
 
 ```powershell
 .\gradlew.bat :app:assembleRelease
-Copy-Item app/build/outputs/apk/release/app-release.apk app_1.0.apk
+Copy-Item app/build/outputs/apk/release/app-release.apk apk_1.1.apk
 ```
 
 macOS / Linux：
 
 ```bash
 bash gradlew :app:assembleRelease
-cp app/build/outputs/apk/release/app-release.apk app_1.0.apk
+cp app/build/outputs/apk/release/app-release.apk apk_1.1.apk
 ```
 
-Gradle 产物位于 `app/build/outputs/apk/release/app-release.apk`，仓库根目录的 `app_1.0.apk` 为提供下载的 Release 包。
+Gradle 产物位于 `app/build/outputs/apk/release/app-release.apk`，仓库根目录的 `apk_1.1.apk` 为提供下载的 1.1 Release 包。
 
 ## 公开签名
 

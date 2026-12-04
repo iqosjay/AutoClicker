@@ -39,4 +39,5 @@ google-services.json
 
 # Public release artifacts explicitly included in this repository.
 !/app_1.0.apk
+!/apk_1.1.apk
 !/signing/roy_pub.jks
